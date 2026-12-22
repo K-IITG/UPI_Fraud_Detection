@@ -4,10 +4,6 @@
 
 A comprehensive machine learning-based system for detecting fraudulent transactions in UPI (Unified Payments Interface) payment networks. This project combines advanced ML algorithms, real-time monitoring, and interactive visualization to provide a robust fraud detection solution.
 
-## Repository
-
-GitHub: [https://github.com/Skismail57/UPIFraudDetectionUsingMachineLearning](https://github.com/Skismail57/UPIFraudDetectionUsingMachineLearning)
-
 ## Features
 
 - **Real-time Transaction Monitoring**: Analyze transactions as they occur to detect suspicious patterns
@@ -133,30 +129,9 @@ The project directory is organised as follows:
     └── k8s/                    # Kubernetes configurations
 ```
 
-## Screenshots
-
-### API Documentation
-![API Documentation](./docs/images/api_documentation.jpg)
-
-### API Endpoints
-![API Endpoints](./docs/images/api_endpoints.jpg)
-
-### Dashboard Overview
-![Dashboard Overview](./docs/images/dashboard_overview.jpg)
-
-### Real-time Transactions
-![Real-time Transactions](./docs/images/realtime_transactions.jpg)
-
-### Fraud Detection Trends
-![Fraud Detection Trends](./docs/images/fraud_detection_trends.jpg)
-
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Author
-
-© 2025 S K Ismail
 
 ---
 
